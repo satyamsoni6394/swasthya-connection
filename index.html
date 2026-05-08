@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swasthya Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">Swasthya Connect</a>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#appointment">Book Appointment</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="login.html" class="nav-button">Login</a></li>
+        <li><a href="signup.html" class="nav-button">Sign Up</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle navigation">
+      <i class="fas fa-bars"></i>
+    </button>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Your Health, Our Priority.</h1>
+      <p class="hero-subtitle">Providing compassionate and comprehensive healthcare solutions for you and your family.
+      </p>
+      <a href="#appointment" class="btn">Book an Appointment</a>
+    </div>
+  </section>
+
+
+  <section id="about" class="about">
+    <div class="container about-content">
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>
+          At Swasthya Connect, our mission is to provide compassionate and comprehensive healthcare services to our community.
+          We are dedicated to delivering patient-centered care with integrity, professionalism, and respect. Our
+          values are rooted in a commitment to excellence and innovation, ensuring that every patient receives the
+          best possible treatment. We offer a wide range of services, including general medicine, specialized care,
+          and preventative health screenings, all designed to support your well-being.
+        </p>
+      </div>
+      <div class="about-image">
+        <img src="images/about-bg.jpg" alt="Healthcare Equipment">
+      </div>
+    </div>
+  </section>
+
+  <section id="doctors" class="doctors">
+    <div class="container">
+      <h2>Meet Our Doctors</h2>
+      <div class="doctor-list">
+        <div class="doctor-card">
+          <h3>Dr. John Smith</h3>
+          <h4>Cardiologist</h4>
+          <div class="doctor-buttons">
+            <a href="#dr-john-smith-profile" class="btn btn-secondary">View Profile</a>
+            <a href="#appointment" class="btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-card">
+          <h3>Dr. Jane Doe</h3>
+          <h4>Pediatrician</h4>
+          <div class="doctor-buttons">
+            <a href="#dr-jane-doe-profile" class="btn btn-secondary">View Profile</a>
+            <a href="#appointment" class="btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-card">
+          <h3>Dr. Robert Brown</h3>
+          <h4>Neurologist</h4>
+          <div class="doctor-buttons">
+            <a href="#dr-robert-brown-profile" class="btn btn-secondary">View Profile</a>
+            <a href="#appointment" class="btn">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="doctor-profiles" class="doctor-profiles-section hidden">
+    <div class="container">
+      <div id="dr-john-smith-profile" class="doctor-profile hidden-profile">
+        <div class="profile-header">
+          <div class="profile-info">
+            <h2>Dr. John Smith</h2>
+            <h4>Cardiologist</h4>
+            <p>Dr. Smith is a board-certified cardiologist with over 15 years of experience specializing in
+              cardiovascular health and disease prevention. He is dedicated to providing personalized care and education
+              to his patients.</p>
+          </div>
+          <button class="close-profile">Close</button>
+        </div>
+        <div class="profile-details">
+          <h3>Specialties:</h3>
+          <ul>
+            <li>Cardiac imaging</li>
+            <li>Interventional cardiology</li>
+            <li>Hypertension management</li>
+          </ul>
+          <h3>Education:</h3>
+          <p>M.D., Harvard Medical School</p><br>
+          <h3>Hospital Affiliations:</h3>
+          <p>Swasthya Connect Hospital</p>
+        </div>
+      </div>
+
+      <div id="dr-jane-doe-profile" class="doctor-profile hidden-profile">
+        <div class="profile-header">
+          <div class="profile-info">
+            <h2>Dr. Jane Doe</h2>
+            <h4>Pediatrician</h4>
+            <p>Dr. Doe is a compassionate pediatrician with a passion for helping children grow and thrive. She focuses
+              on preventative care, vaccinations, and treating common childhood illnesses.</p>
+          </div>
+          <button class="close-profile">Close</button>
+        </div>
+        <div class="profile-details">
+          <h3>Specialties:</h3>
+          <ul>
+            <li>Well-child check-ups</li>
+            <li>Adolescent medicine</li>
+            <li>Immunizations</li>
+          </ul>
+          <h3>Education:</h3>
+          <p>M.D., Stanford University School of Medicine</p><br>
+          <h3>Hospital Affiliations:</h3>
+          <p>Swasthya Connect Children's Hospital</p>
+        </div>
+      </div>
+
+      <div id="dr-robert-brown-profile" class="doctor-profile hidden-profile">
+        <div class="profile-header">
+          <div class="profile-info">
+            <h2>Dr. Robert Brown</h2>
+            <h4>Neurologist</h4>
+            <p>Dr. Brown is a leading neurologist with expertise in treating complex neurological disorders, including
+              migraines, epilepsy, and multiple sclerosis. His research contributes to advancements in the field.</p>
+          </div>
+          <button class="close-profile">Close</button>
+        </div>
+        <div class="profile-details">
+          <h3>Specialties:</h3>
+          <ul>
+            <li>Epilepsy treatment</li>
+            <li>Migraine management</li>
+            <li>Stroke rehabilitation</li>
+          </ul>
+          <h3>Education:</h3>
+          <p>M.D., Johns Hopkins School of Medicine</p><br>
+          <h3>Hospital Affiliations:</h3>
+          <p>Swasthya Connect Research Center</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="appointment" class="appointment">
+    <div class="container">
+      <h2>Book an Appointment</h2>
+      <form id="appointmentForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required>
+        </div>
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="form-group">
+          <label for="time">Preferred Time</label>
+          <input type="time" id="time" name="time" required>
+        </div>
+        <div class="form-group">
+          <label for="reason">Reason for Visit</label>
+          <textarea id="reason" name="reason" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn">Submit Appointment</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Our Details</h3>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> info@Swasthya Connect.com</p>
+          <p><i class="fas fa-map-marker-alt"></i> 123 Health Ave, Wellness City, 12345</p>
+        </div>
+        <div class="contact-form-container">
+          <h3>Send us a Message</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" name="contactName" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" name="contactEmail" required>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3>About Swasthya Connect</h3>
+          <p>
+            Your trusted partner for health and wellness. We are committed to providing professional, compassionate care
+            to our community.
+          </p>
+        </div>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Our Doctors</a></li>
+        <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact Info</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Health St, Wellness City</p>
+        <p><i class="fas fa-phone-alt"></i> (123) 456-7890</p>
+        <p><i class="fas fa-envelope"></i> info@Swasthya Connect.com</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Swasthya Connect. All rights reserved.</p>
+    </div>
+    </div>
+  </footer>
+  <div class="footer-links">
+    <h3>Quick Links</h3>
+    <ul>
+      <script src="script.js"></script>
+      <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          const profileLinks = document.querySelectorAll('.doctor-buttons a.btn-secondary');
+          const closeButtons = document.querySelectorAll('.close-profile');
+          const doctorProfilesSection = document.getElementById('doctor-profiles');
+          const doctorProfiles = document.querySelectorAll('.doctor-profile');
+          const doctorsSection = document.getElementById('doctors');
+
+          profileLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+              e.preventDefault();
+              const targetProfileId = link.getAttribute('href').substring(1);
+
+              // Hide the main doctors section
+              doctorsSection.classList.add('hidden');
+
+              // Show the detailed profiles section
+              doctorProfilesSection.classList.remove('hidden');
+
+              // Hide all profiles
+              doctorProfiles.forEach(profile => {
+                profile.classList.add('hidden-profile');
+              });
+
+              // Show the selected profile
+              const targetProfile = document.getElementById(targetProfileId);
+              if (targetProfile) {
+                targetProfile.classList.remove('hidden-profile');
+                // Scroll to the top of the profile section
+                doctorProfilesSection.scrollIntoView({ behavior: 'smooth' });
+              }
+            });
+          });
+
+          closeButtons.forEach(button => {
+            button.addEventListener('click', () => {
+              // Hide the detailed profiles section
+              doctorProfilesSection.classList.add('hidden');
+
+              // Show the main doctors section
+              doctorsSection.classList.remove('hidden');
+
+              // Scroll back to the doctors section
+              doctorsSection.scrollIntoView({ behavior: 'smooth' });
+            });
+          });
+        });
+      </script>
+</body>
+
+</html>

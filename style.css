@@ -1,0 +1,782 @@
+/* Universal Styles */
+:root {
+    --primary-color: #0d47a1;
+    /* A deep, professional navy blue */
+    --secondary-color: #455a64;
+    /* Pure white for cards */
+    --text-color: #212121;
+    /* A dark charcoal gray for main text */
+    --white: #fff;
+    --font-family: 'Poppins', sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  background: linear-gradient(-45deg, #f0f9ff, #e0f7fa, #f9fbe7, #fff3e0);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(13, 71, 161, 0.2);
+    font-size: 20px;
+}
+
+.btn:hover {
+    background: #093c8d;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(13, 71, 161, 0.3);
+}
+
+/* 1. Navigation Bar */
+.navbar {
+    position: fixed;
+    width: 100%;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar nav ul li {
+    margin-left: 30px;
+}
+
+.navbar nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight:600;
+    position: relative;
+    transition: color 0.3s ease;
+    font-size: 20px;
+}
+
+.navbar nav ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.navbar nav ul li a:hover::after {
+    width: 100%;
+}
+
+.navbar .nav-button {
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.navbar .nav-button:hover {
+    background: #093c8d;
+    transform: translateY(-2px);
+}
+
+.navbar .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+/* 2. Hero Section */
+/* 2. Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/hero-bg.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    /* Parallax effect */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 40px 60px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--white);
+    animation: fadeInSlideUp 1s ease-out forwards;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    font-weight: 300;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #b0e0e6;
+    /* A soft, visible light blue for contrast */
+    animation: fadeInSlideUp 1s ease-out forwards 0.3s;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.hero-content .btn {
+    animation: fadeInSlideUp 1s ease-out forwards 0.6s;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+/* Keyframe for the animation */
+@keyframes fadeInSlideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive adjustments for Hero section */
+@media (max-width: 768px) {
+    .hero-content {
+        padding: 30px 20px;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+}
+
+/* General Section Styles */
+section {
+    padding: 100px 0;
+    position: relative;
+}
+
+section:nth-of-type(even) {
+    background-color: var(--card-background);
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 60px;
+    font-size: 3rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    position: relative;
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--primary-color);
+    border-radius: 2px;
+}
+
+/* 3. About Us Section */
+.about {
+    background-color: var(--background-color);
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-text {
+    flex: 1;
+    text-align: left;
+}
+
+.about-text h2 {
+    text-align: left;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+    font-size: 60px;
+}
+
+.about-text h2::after {
+    left: 0;
+    transform: translateX(0);
+}
+
+.about-text p {
+    text-align: left;
+    max-width: none;
+    margin: 0;
+    font-size: 1.4rem;
+    color: var(--secondary-color);
+    font-weight:500;
+}
+
+.about-image {
+    flex: 0 0 40%;
+    text-align: right;
+}
+
+.about-image img {
+    max-width: 150%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* 4. Doctors Section */
+/* 4. Doctors Section */
+.doctors {
+    background-color: var(--white);
+}
+
+.doctor-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.doctor-card {
+    background: var(--card-background);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 3px solid black;
+}
+
+.doctor-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-card h3 {
+    margin-bottom: 8px;
+    font-size: 1.6rem;
+    color: var(--primary-color);
+}
+
+.doctor-card h4 {
+    color: var(--secondary-color);
+    font-weight: 500;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.doctor-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.doctor-buttons .btn {
+    padding: 10px 20px;
+}
+
+.doctor-buttons .btn-secondary {
+    background: var(--secondary-color);
+}
+
+.doctor-buttons .btn-secondary:hover {
+    background: #5a646c;
+}
+
+
+/* Detailed Doctor Profiles Section */
+.doctor-profiles-section {
+    padding: 60px 0;
+    background-color: var(--background-color);
+}
+
+.doctor-profile {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--card-background);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    border: 2px solid black;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.profile-header img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+}
+
+.profile-info h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.profile-info p{
+    font-size: 1.2rem;
+}
+
+.profile-info h4 {
+    color: var(--secondary-color);
+    font-size: 1.6rem;
+    font-weight:bold;
+    margin-bottom: 15px;
+}
+
+.profile-details h3 {
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.profile-details p{
+    font-size: 1.2rem;
+}
+
+.profile-details ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.profile-details li {
+    background-color: #f0f4f8;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    font-size: 1.3rem;
+}
+
+.close-profile {
+    position: absolute;
+    top: 20px;
+    right: 18px;
+    background: var(--secondary-color);
+    color: var(--black);
+    border: 1px solid rgb(21, 34, 156) ;
+    border-radius: 15px;
+    width: 70px;
+    height: 70px;
+    font-size: 1.7rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.close-profile:hover {
+    background-color: #5a646c;
+}
+
+/* Utility Class to Hide Elements */
+.hidden {
+    display: none;
+}
+.hidden-profile {
+    display: none;
+}
+
+/* Responsive adjustments for Doctor Profiles */
+@media (max-width: 768px) {
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-info h2 {
+        font-size: 2rem;
+    }
+}
+
+/* 5. & 6. Form Styles */
+.appointment {
+    background-color: var(--background-color);
+}
+
+.appointment form{
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-color);
+    font-size: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(13, 71, 161, 0.25);
+}
+
+.contact-content {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.contact-info,
+.contact-form-container {
+    flex: 1;
+}
+
+.contact-info {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.contact-info p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.contact-info i {
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+/* Footer */
+.footer {
+    background: #343435;
+    /* A dark, professional background */
+    color: #ced4da;
+    /* Light gray text for contrast */
+    padding: 60px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer h3 {
+    color: var(--white);
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.footer h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    height: 3px;
+    width: 50px;
+    background: var(--primary-color);
+    border-radius: 2px;
+}
+
+.footer-about p,
+.footer-contact p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.footer-contact i {
+    font-size: 1.3rem;
+    margin-right: 15px;
+    color: var(--primary-color);
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+    font-size: 10px;
+}
+
+.footer-links a {
+    color: #ced4da;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 10px;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+.social-links {
+    margin-top: 25px;
+}
+
+.social-links a {
+    color: var(--white);
+    font-size: 1.5rem;
+    margin-right: 20px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+    transform: translateY(-5px);
+}
+
+.footer-bottom {
+    border-top: 1px solid #343a40;
+    padding-top: 25px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #a0a0a0;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .footer-contact p {
+        justify-content: center;
+    }
+
+    .social-links {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+/* Login and Sign Up Page Styles */
+.login-page,
+.signup-page {
+    padding-top: 150px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--background-color);
+}
+
+.login-container,
+.signup-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background: var(--card-background);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-container h2,
+.signup-container h2 {
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+
+.login-container p,
+.signup-container p {
+    margin-top: 20px;
+}
+
+.login-container a,
+.signup-container a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-container a:hover,
+.signup-container a:hover {
+    text-decoration: underline;
+}
+
+/* 7. Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .navbar nav ul {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .navbar nav ul li {
+        margin: 10px 0;
+    }
+
+    .navbar .menu-toggle {
+        display: block;
+    }
+
+    .hero-content blockquote {
+        font-size: 1.8rem;
+    }
+
+    section h2 {
+        font-size: 2rem;
+    }
+
+    .contact-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text h2 {
+        text-align: center;
+    }
+
+    .about-text h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .about-image {
+        width: 70%;
+        margin: 0 auto;
+        text-align: center;
+    }
+}
